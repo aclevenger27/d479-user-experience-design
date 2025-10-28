@@ -1,0 +1,350 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fb;
+  color: #1d2530;
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+  padding: 1rem;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #0f2742;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url("https://images.unsplash.com/photo-1533371452382-d45a9da51ad9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1173") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta {
+  background-color: #0f2742;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+footer {
+  background: #0f2742;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ====== About Section ====== */
+#about {
+  background-color: #f5f7fb;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: #0f2742;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+#about h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #0f2742;
+}
+
+#about p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+/* ====== Page Intro ====== */
+.page-intro {
+  background: #f5f7fb;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: #0f2742;
+}
+.page-intro .container { max-width: 900px; margin: 0 auto; }
+.page-intro h2 { margin: 0 0 .5rem; font-size: 2rem; }
+.page-intro p { margin: 0 auto; line-height: 1.7; }
+
+/* ====== Lodging (grid + cards) ====== */
+
+/* container: keep ONE definition in your file */
+.container { width: min(1400px, 92%); margin: 0 auto; }
+
+/* grid */
+.lodging-grid{
+  display: grid;
+  grid-template-columns: repeat(4, minmax(280px, 1fr));
+  gap: 1.75rem;
+  padding: 3rem 0;
+}
+
+/* card */
+.lodging-card{
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #dbe2ea;
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 24px rgba(10,27,45,.08);
+  transition: transform .25s ease, box-shadow .25s ease;   /* <-- hover anim */
+  will-change: transform, box-shadow;
+}
+
+/* hover effect (same feel as transportation) */
+.lodging-card:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 18px 36px rgba(10,27,45,.18);
+}
+
+.lodging-card h3{ margin:.8rem 0 .5rem; color:#0f2742; }
+.lodging-card ul{ margin:0; padding-left:1rem; line-height:1.6; }
+
+/* image (works for <img> or placeholder divs) */
+.lodging-img{
+  width:100%;
+  aspect-ratio:16/9;
+  height:auto;
+  object-fit:cover;
+  border-radius:14px;
+  margin-bottom:.9rem;
+  display:block;
+}
+
+/* optional gradient placeholders (if any remain) */
+.lodging-img.bnb{    background:linear-gradient(135deg,#f6d365,#fda085);}
+.lodging-img.hotel{  background:linear-gradient(135deg,#a1c4fd,#c2e9fb);}
+.lodging-img.hostel{ background:linear-gradient(135deg,#d4fc79,#96e6a1);}
+
+/* notes box */
+.lodging-notes{ padding-bottom:2.5rem; }
+.note{ background:#0f2742; color:#fff; border-radius:12px; padding:1rem 1.25rem; }
+.note h4{ margin:0 0 .5rem; }
+
+/* responsive columns */
+@media (max-width:1280px){ .lodging-grid{ grid-template-columns:repeat(3,minmax(280px,1fr)); } }
+@media (max-width:960px){  .lodging-grid{ grid-template-columns:repeat(2,minmax(260px,1fr)); } }
+@media (max-width:620px){  .lodging-grid{ grid-template-columns:1fr; } }
+
+/* ===== Transportation (match Lodging look) ===== */
+.transport-grid{
+  display: grid;
+  grid-template-columns: repeat(4, minmax(280px, 1fr));
+  gap: 1.75rem;
+  padding: 3rem 0;
+}
+
+.transport-card{
+  background: #fff;
+  border: 1px solid #dbe2ea;
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 24px rgba(10,27,45,.08);
+}
+
+.transport-img{
+  width: 100%;
+  aspect-ratio: 16 / 9;   /* horizontal rectangle */
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 0.9rem;
+  display: block;
+}
+
+/* Transportation Card Styles */
+.transport-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.transport-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  width: 260px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.transport-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Images inside each card */
+.transport-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+/* responsive columns */
+@media (max-width: 1200px){ .transport-grid{ grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 900px){  .transport-grid{ grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px){  .transport-grid{ grid-template-columns: 1fr; } }
+
+
+/* Travel Tips */
+.transport-tips { padding-bottom: 2.5rem; }
+.note {
+  background: #0f2742;
+  color: #fff;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+.note h4 { margin: 0 0 .5rem; }
+
+@media (max-width: 1000px) {
+  .transport-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .transport-grid { grid-template-columns: 1fr; }
+}
+
+/* ====== Entertainment Page ====== */
+.entertain-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.75rem;
+  padding: 3rem 0;
+}
+
+/* Individual Cards */
+.entertain-card {
+  background: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 16px;
+  padding: 1.25rem;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(10, 27, 45, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform, box-shadow;
+}
+
+/* Hover Effect (matches Lodging/Transportation) */
+.entertain-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 36px rgba(10, 27, 45, 0.18);
+}
+
+.entertain-card h3 {
+  margin: 0.8rem 0 0.5rem;
+  color: #0f2742;
+}
+
+.entertain-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #1d2530;
+}
+
+/* Images or Placeholders */
+.entertain-img {
+  width: 100%;
+  height: 150px;
+  border-radius: 12px;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, #6f86d6, #89f7fe);
+  object-fit: cover;
+}
+
+/* Optional Color Variations */
+.entertain-img.beach      { background: linear-gradient(135deg, #fbc2eb, #a6c1ee); }
+.entertain-img.rainforest { background: linear-gradient(135deg, #d4fc79, #96e6a1); }
+.entertain-img.nightlife  { background: linear-gradient(135deg, #f6d365, #fda085); }
+.entertain-img.culture    { background: linear-gradient(135deg, #a1c4fd, #c2e9fb); }
+
+/* Tips Section */
+.entertain-tips {
+  padding-bottom: 2.5rem;
+}
+
+/* Responsive Layout */
+@media (max-width: 1000px) {
+  .entertain-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .entertain-grid { grid-template-columns: 1fr; }
+}
+
+/* ====== FAQs ====== */
+.faq-list { padding: 2rem 0; }
+
+.faq {
+  background: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 12px;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 10px 20px rgba(10,27,45,.06);
+  overflow: hidden;
+}
+
+.faq summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.9rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  color: #0f2742;
+  font-weight: 700;
+}
+
+.faq summary::-webkit-details-marker { display: none; }
+
+.faq[open] summary {
+  border-bottom: 1px solid #dbe2ea;
+  background: #f8fbff;
+}
+
+.faq-content { padding: 0.9rem 1rem 1.1rem; color: #1d2530; line-height: 1.7; }
+
+/* small note block reuse */
+.faq-note { padding-bottom: 2.5rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-content { animation: faq-reveal .18s ease-out; }
+  @keyframes faq-reveal {
+    from { opacity: 0; transform: translateY(-2px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
